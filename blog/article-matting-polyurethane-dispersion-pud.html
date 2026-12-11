@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matting Polyurethane Dispersions (PUD): A Formulator's Notes | Censilcoat</title>
+<meta name="description" content="Matting polyurethane dispersion (PUD) coatings: how PUD chemistry affects silica, safe dispersion, pH and coalescent balance, gloss drift and lab test steps.">
+<meta name="keywords" content="" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="canonical" href="https://censilcoat.com/blog/article-matting-polyurethane-dispersion-pud">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Censilcoat">
+<meta property="og:title" content="Matting Polyurethane Dispersions (PUD): A Formulator's Notes | Censilcoat">
+<meta property="og:description" content="Matting polyurethane dispersion (PUD) coatings: how PUD chemistry affects silica, safe dispersion, pH and coalescent balance, gloss drift and lab test steps.">
+<meta property="og:url" content="https://censilcoat.com/blog/article-matting-polyurethane-dispersion-pud">
+<meta property="og:image" content="https://censilcoat.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Matting Polyurethane Dispersions (PUD): A Formulator's Notes | Censilcoat">
+<meta name="twitter:description" content="Matting polyurethane dispersion (PUD) coatings: how PUD chemistry affects silica, safe dispersion, pH and coalescent balance, gloss drift and lab test steps.">
+<meta name="twitter:image" content="https://censilcoat.com/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/tailwind.css">
+<style>
+  body { font-family: 'Inter', system-ui, sans-serif; }
+  .glass { background: rgba(255,255,255,0.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+  .article-body h2 { margin-top: 2.25rem; font-size: 1.35rem; line-height: 1.35; font-weight: 700; color: #0F172A; }
+  .article-body h3 { margin-top: 1.5rem; font-size: 1.08rem; font-weight: 700; color: #0F172A; }
+  .article-body p { margin-top: 0.9rem; }
+  .article-body ul, .article-body ol { margin-top: 0.9rem; padding-left: 1.4rem; }
+  .article-body ul { list-style: disc; }
+  .article-body ol { list-style: decimal; }
+  .article-body li { margin-top: 0.4rem; }
+  .article-body table { width: 100%; border-collapse: collapse; margin-top: 1rem; font-size: 0.875rem; }
+  .article-body th { text-align: left; padding: 0.6rem 0.8rem; border-bottom: 2px solid #E2E8F0; color: #64748B; font-weight: 600; }
+  .article-body td { padding: 0.6rem 0.8rem; border-bottom: 1px solid #E2E8F0; vertical-align: top; }
+  .article-body a { color: #0369A1; font-weight: 500; }
+  .article-body a:hover { text-decoration: underline; }
+  .article-body strong { color: #0F172A; }
+  .article-body caption { caption-side: bottom; text-align: left; font-size: 0.75rem; color: #94A3B8; padding-top: 0.5rem; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=AW-17853357891"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-17853357891');
+  gtag('config', 'G-BTGL2GJGHV');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://censilcoat.com/#censil",
+      "name": "Censil",
+      "description": "Integrated silica manufacturing and trading group with its own plant in Fujian, China.",
+      "sameAs": [
+        "https://www.linkedin.com/company/longyan-shenghe-trading-co.-ltd./"
+      ],
+      "legalName": "Longyan Shenghe Trading Co., Ltd."
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://censilcoat.com/#organization",
+      "name": "Censilcoat",
+      "alternateName": "Censil Coating",
+      "url": "https://censilcoat.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://censilcoat.com/og-image.png",
+        "width": 1200,
+        "height": 630
+      },
+      "description": "Factory-direct manufacturer of waterborne silica matting agents — performance-matched to commonly used imported grades such as OK 412, TS 100 and ED 30, at 20-30% lower cost.",
+      "foundingDate": "2010",
+      "email": "jan.jiang@censilcoat.com",
+      "telephone": "+1-619-558-6563",
+      "parentOrganization": {
+        "@id": "https://censilcoat.com/#censil"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://censilcoat.com/blog/article-matting-polyurethane-dispersion-pud#webpage",
+      "url": "https://censilcoat.com/blog/article-matting-polyurethane-dispersion-pud",
+      "name": "Matting Polyurethane Dispersions (PUD): A Formulator's Notes",
+      "description": "Matting polyurethane dispersion (PUD) coatings: how PUD chemistry affects silica, safe dispersion, pH and coalescent balance, gloss drift and lab test steps.",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "isPartOf": {
+        "@id": "https://censilcoat.com/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://censilcoat.com/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://censilcoat.com/blog.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Matting Polyurethane Dispersions (PUD): A Formulator's Notes",
+          "item": "https://censilcoat.com/blog/article-matting-polyurethane-dispersion-pud"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Matting Polyurethane Dispersions (PUD): A Formulator's Notes",
+      "description": "Matting polyurethane dispersion (PUD) coatings: how PUD chemistry affects silica, safe dispersion, pH and coalescent balance, gloss drift and lab test steps.",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "author": {
+        "@type": "Organization",
+        "name": "Censilcoat",
+        "url": "https://censilcoat.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Censilcoat",
+        "url": "https://censilcoat.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://censilcoat.com/og-image.png"
+        }
+      },
+      "mainEntityOfPage": "https://censilcoat.com/blog/article-matting-polyurethane-dispersion-pud",
+      "image": "https://censilcoat.com/lab-qc.webp",
+      "keywords": "matting polyurethane dispersion PUD",
+      "about": [
+        "matting polyurethane dispersion PUD",
+        "silica matting agent",
+        "waterborne coating formulation"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can a silica matting agent be added directly to a polyurethane dispersion?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Often yes, under moderate shear and with temperature kept low. If the PUD is known to be shear- or solvent-sensitive, a safer route is to predisperse the silica in water with wetting agent and defoamer and then add that slurry to the PUD under gentle stirring."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does my matte PUD coating lose matting efficiency compared with an acrylic?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PUD films often level very well and can wet and cover silica particles near the surface, and higher-solids PUD formulas shrink less on drying, so fewer particles are pushed up into the surface. A grade with higher matting efficiency, a slightly higher dosage within the 1 to 4 percent range or a lower application solids usually restores the gloss target."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does silica affect film formation of a PUD coating?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It can. Porous silica absorbs water and part of the coalescent or co-solvent, which may slightly raise the minimum film-forming temperature of the system. Check film formation and cracking at the lowest drying temperature you expect on the line, and adjust coalescent if needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does gloss change in a 2K waterborne PU after mixing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "As the polyisocyanate reacts with water and the polyol, viscosity, film shrinkage and leveling change over the pot life, which shifts how the silica sits at the surface. Measure gloss on panels sprayed at the start, middle and end of the pot life and specify the usable window."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Censilcoat grade suits a matte PUD clear coat?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Censil651, d50 4.9 to 5.2 micrometres and benchmarked against ED 2, is the lead grade for fine-touch, high-clarity semi-matte and matte PUD clears. Censil660 suits water-white clears on dark wood and Censil1650A suits lower-gloss or tactile finishes. A free 2 kg sample is available."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script defer="" src="/assets/track.js?v=20260825"></script>
+<!-- 51.la -->
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+<script>LA.init({id:"3RnyMmgN6O5bxRjx",ck:"3RnyMmgN6O5bxRjx"})</script>
+</head>
+<body class="bg-gradient-to-br from-slate-50 via-white to-sky-50 min-h-screen">
+
+<header class="sticky top-0 z-50 glass border-b border-slate-200/60">
+  <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+    <a href="/" class="flex items-center space-x-2">
+      <span class="text-xl font-bold text-sky-700">Censilcoat</span>
+    </a>
+    <div class="hidden md:flex items-center space-x-6 text-sm font-medium text-slate-600">
+      <a href="/" class="hover:text-sky-700">Home</a>
+      <a class="hover:text-sky-700" href="/products">Products</a>
+      <a class="hover:text-sky-700 text-sky-700" href="/blog">Resources</a><a class="hover:text-sky-700 text-sky-700" href="/faq">FAQ</a>
+      <a class="hover:text-sky-700" href="/contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+  <nav class="text-sm text-slate-500 mb-8">
+    <a href="/" class="hover:text-sky-700">Home</a>
+    <span class="mx-2">/</span>
+    <a class="hover:text-sky-700" href="/blog">Blog</a>
+    <span class="mx-2">/</span>
+    <span class="text-slate-700">Matting Polyurethane Dispersions (PUD): A Formulator's Notes</span>
+  </nav>
+
+  <article>
+    <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight mb-4">Matting Polyurethane Dispersions (PUD): A Formulator's Notes</h1>
+    <p class="text-sm text-slate-500 mb-8">Published: 2026-12-11 · Censilcoat Technical Team · Formulation</p>
+
+    <img src="/lab-qc.webp" alt="Lab QC check of gloss and fineness on a matte polyurethane dispersion PUD coating formulated with silica matting agent" loading="lazy" class="w-full h-auto rounded-2xl shadow-sm mb-10">
+
+    <div class="article-body">
+<p>Matting a polyurethane dispersion (PUD) looks simple on paper: add 1–4% silica, stir, spray. In the lab it is often less forgiving than matting a straight acrylic emulsion. PUDs level extremely well, carry their own co-solvent and neutralizing amine, can be sensitive to shear and heat, and in 2K form change their behaviour over the pot life. Each of those traits affects where the silica ends up in the dry film, and therefore the gloss, clarity and feel you measure. These notes collect the practical points that matter most when matting a PUD or PU-acrylic hybrid for wood, furniture or plastic coatings: how the resin influences matting efficiency, how to incorporate the silica without damaging the dispersion, which side effects to watch, and how to test a grade properly.</p>
+
+<h2>Why PUDs behave differently from acrylic emulsions</h2>
+<p>A PUD is a polyurethane polymer dispersed in water, usually stabilized by built-in ionic groups (commonly carboxylate groups neutralized with an amine) rather than by added surfactant. Compared with a typical acrylic emulsion, a few general features change the matting picture:</p>
+<ul>
+<li><strong>Very fine particles and excellent leveling.</strong> PUD particles are typically small, and the polymer often coalesces into a smooth, continuous film. Good flow is why PUDs are prized for clear wood finishes, but it also means the wet film can wet and partly cover silica particles near the surface, which reduces surface roughness and raises gloss.</li>
+<li><strong>Co-solvent and amine.</strong> Many PUDs contain a small amount of co-solvent from manufacture and an amine for neutralization. Porous silica can absorb part of the co-solvent and water, and the silica surface can interact with pH. Both affect film formation and stability.</li>
+<li><strong>Hard and soft segments.</strong> PUD films combine hard urethane segments with softer polyol segments. That gives the toughness and abrasion resistance formulators want, and it also makes the film more elastic than many acrylics, which influences touch, burnishing and how the matting texture survives rubbing.</li>
+<li><strong>Variety of chemistries.</strong> Polyester, polyether and polycarbonate-based PUDs, self-crosslinking types and PU-acrylic hybrids all behave differently, so treat each base resin as its own matting project.</li>
+</ul>
+
+<h2>How matting a polyurethane dispersion (PUD) film works</h2>
+<p>Silica matting relies on particles creating micro-roughness at the film surface as it dries. As water and co-solvent evaporate, the film shrinks and the binder level falls, so silica particles near the top push up a textured surface that scatters light. Three factors set how strongly that happens in a PUD:</p>
+<ol>
+<li><strong>Volume shrinkage.</strong> Lower application solids generally mean more shrinkage and more pronounced surface texture. A PUD topcoat run at high solids may need noticeably more silica to reach the same 60° gloss than the same resin diluted for spraying.</li>
+<li><strong>Leveling and drying speed.</strong> Slow, extended flow (from high co-solvent content or warm, humid drying) gives the binder time to bury the particles, raising gloss. Faster set locks the texture in earlier. This is also why gloss in PUD coatings can vary with drying conditions on the line.</li>
+<li><strong>Particle size versus film thickness.</strong> The coarser the silica relative to the dry film, the more efficiently it mattes, but the rougher the feel and the higher the risk of haze. Finer grades give smoother touch and better clarity but need either a higher dosage or a thinner film for the same gloss.</li>
+</ol>
+<p>Refractive index also helps in PUD clears. Amorphous silica and many polyurethane films have reasonably close refractive indices, which is one reason well-dispersed fine silica can give good transparency in PUD wood finishes, provided the particle size distribution is narrow and there are few oversized particles.</p>
+
+<h2>Incorporating silica without damaging the dispersion</h2>
+<p>Some PUDs tolerate direct addition of silica under a high-speed disperser; others are sensitive to prolonged high shear, local heating or solvent shock and can form grit or coagulum. If you do not know how your PUD behaves, assume it is sensitive and use one of these routes. For more general dispersion guidance, see our article on <a href="/blog/article-matting-agent-dispersion">dispersing silica matting agents without bead milling</a>.</p>
+<table>
+<thead>
+<tr><th>Route</th><th>How to do it</th><th>Best for</th><th>Watch out for</th></tr>
+</thead>
+<tbody>
+<tr><td>Direct addition to the letdown</td><td>Charge PUD, water, defoamer and wetting agent; add silica slowly into the vortex under moderate shear; disperse 15–20 min</td><td>Robust PUDs and hybrids; fast lab work</td><td>Temperature rise in the batch; foam; check for grit after dispersion</td></tr>
+<tr><td>Aqueous silica slurry (predispersion)</td><td>Disperse silica in water with wetting agent, defoamer and a little thickener, then add the slurry to the PUD under low shear</td><td>Shear- or heat-sensitive PUDs; production where the slurry is shared across products</td><td>Slurry settling if stored; slurry solids must be accounted for in the formula</td></tr>
+<tr><td>Partial resin grind</td><td>Disperse silica in a portion of the PUD or in a compatible acrylic, then let down with the remaining resin</td><td>Hybrid formulas where the acrylic part is robust</td><td>Shear on the resin portion; check compatibility of blended binders</td></tr>
+</tbody>
+<caption>General industry practice; always confirm the PUD supplier's handling recommendations for shear, temperature and co-solvent addition.</caption>
+</table>
+<p>Practical points that apply to all routes:</p>
+<ul>
+<li>Add co-solvents and coalescents diluted with water and slowly, not as a concentrated shot into the PUD, to avoid local solvent shock.</li>
+<li>Monitor batch temperature during dispersion; many formulators keep it moderate rather than letting the high-speed disperser heat the batch.</li>
+<li>Pre-wet the silica well. Air entrained in porous silica is a common source of microfoam in PUD clears, so put a defoamer in before the silica goes in.</li>
+<li>Check fineness of grind on a Hegman gauge and filter before filling. Specks in a glossy PUD are easy to see, and they are even more obvious in a semi-matte clear.</li>
+</ul>
+
+<h2>Side effects to check: pH, viscosity, film formation and stability</h2>
+<h3>pH and amine balance</h3>
+<p>PUDs are usually supplied in a mildly alkaline pH range and rely on the neutralized ionic groups for stability. Adding silica, which has a slightly acidic surface, and other additives can shift pH. Measure pH after silica addition and after a few days of storage, and correct with the same amine family the formula already uses if it drifts below the PUD supplier's recommended window. Our note on <a href="/blog/article-silica-ph-stability-waterborne">pH and storage stability of silica in waterborne coatings</a> goes into more detail.</p>
+<h3>Viscosity and rheology</h3>
+<p>Many PUDs have a low, nearly Newtonian viscosity. Porous silica absorbs water and raises viscosity, and in a thin system the change can be surprisingly large at higher dosages. Measure viscosity before and after silica and adjust thickener afterwards, so you are not chasing two variables at once.</p>
+<h3>Film formation and cracking</h3>
+<p>Because silica can absorb part of the coalescent, a matte version of a PUD formula may form film less well at low temperature than the gloss version. Check film formation, clarity and micro-cracking at the lowest drying temperature you expect in production, especially for higher dosages and thick films. Adjust coalescent in small steps rather than adding a large excess, which slows drying and can raise gloss.</p>
+<h3>Settling and storage</h3>
+<p>Low-viscosity PUD clears give silica every opportunity to settle. Wax-treated silica tends to form a softer sediment that stirs back, but storage stability still needs to be built into the rheology package. Run a heated storage test (for example 7 days at 50°C) and check sediment, viscosity, pH and gloss of a panel sprayed after storage against one sprayed fresh.</p>
+
+<h2>Gloss drift in 2K and crosslinked PUD systems</h2>
+<p>When a PUD is crosslinked with a water-dispersible polyisocyanate, the mixed system changes over the pot life: the isocyanate reacts with water and the polyol, viscosity and film properties shift, and so does gloss. The same can apply, to a lesser extent, to other crosslinkers. Some general practices help:</p>
+<ul>
+<li>Spray panels at the start, middle and end of the stated pot life and record 60° and 85° gloss for each. Gloss drift during pot life is a common reason a matte 2K finish fails appearance QC.</li>
+<li>Keep the matting agent in the polyol component and check that it is well dispersed before mixing with the hardener.</li>
+<li>Compare dosage ladders on the mixed system, not only on the polyol component.</li>
+<li>Define the usable pot life by appearance as well as by viscosity or chemical resistance.</li>
+</ul>
+<p>Our guide to <a href="/blog/article-2k-waterborne-wood-coating-matte">matting 2K waterborne wood coatings</a> covers pot life and gloss drift in more depth.</p>
+
+<h2>A lab workflow for matting a PUD</h2>
+<p>A typical structured sequence:</p>
+<ol>
+<li><strong>Fix the base.</strong> Lock the PUD, co-solvent, defoamer, wetting agent and wax levels in a gloss version first, and confirm it forms film and passes your key resistance tests.</li>
+<li><strong>Run a dosage ladder.</strong> Prepare the matte version at 1, 2, 3 and 4% silica on total formulation, using the same dispersion route and time for each.</li>
+<li><strong>Apply at production film thickness.</strong> Use the same applicator or spray settings and the same substrate as production, and dry under controlled conditions.</li>
+<li><strong>Measure.</strong> 60° and 85° gloss, Hegman fineness, viscosity and pH, clarity over a black panel or dark wood, and feel. Add hardness, scratch or burnish resistance and chemical resistance as your specification requires.</li>
+<li><strong>Store and repeat.</strong> Heat-age the liquid, re-measure, and spray again to check gloss stability.</li>
+<li><strong>Fine-tune.</strong> Adjust dosage in small steps (for example ±0.3%) around the dosage that hits target, then confirm on a production line trial.</li>
+</ol>
+<p>If a grade needs much more than about 4–5% to reach your gloss target in a given PUD, the grade is likely too fine or too low in matting efficiency for that system. Changing grade is usually better than over-dosing, which raises viscosity and can reduce clarity and resistance properties.</p>
+
+<h2>How Censilcoat grades fit PUD systems</h2>
+<p>The lead Censilcoat grade for matte PUD clear coats is <strong>Censil651</strong>, d50 4.9–5.2 μm, benchmarked 1:1 against ED 2. It is designed for fine touch and a smooth surface in high-clarity semi-matte and matte clears, which is where PUD wood and furniture topcoats usually sit. The <a href="/alternatives/ed-2-alternative.html">ED 2 alternative page</a> sets out the benchmark.</p>
+<table>
+<thead>
+<tr><th>Grade</th><th>d50 (μm)</th><th>Where it fits in PUD work</th></tr>
+</thead>
+<tbody>
+<tr><td>Censil651</td><td>4.9–5.2</td><td>Lead grade: fine-touch, high-clarity semi-matte and matte PUD clears</td></tr>
+<tr><td>Censil660</td><td>5.0–5.3</td><td>Water-white clear topcoats where haze on dark solid wood is the main concern</td></tr>
+<tr><td>Censil351C</td><td>4.8–5.1</td><td>Fine universal grade balancing appearance and stability, including PU-acrylic blends</td></tr>
+<tr><td>Censil1650A</td><td>6.2–6.5</td><td>Lower-gloss, deep-matte and tactile PUD finishes on furniture and plastics</td></tr>
+</tbody>
+</table>
+<p>All Censilcoat grades are wax-modified amorphous precipitated silica with a pore volume of 1.6–1.8 mL/g and a surface area of 250–280 m²/g. They are typically used at 1–4% on total formulation and incorporate with high-speed dispersion in 15–20 minutes, without bead milling. The lead grades are used in waterborne acrylic, PUD, UV-curable and 2K systems. A good starting point is a ladder of Censil651 at the same dosage as your current grade plus one step either side, run through the workflow above. Full specifications are on the <a href="/products.html">products page</a>, and the <a href="/solutions.html">solutions page</a> describes the high-clarity water-white matting route. Material ships in 20 kg bags with an MOQ of 500 kg.</p>
+    </div>
+
+    <section class="mt-12 bg-sky-50 border border-sky-200 rounded-xl p-6">
+      <h2 class="text-xl font-bold text-sky-900 mb-4">Frequently Asked Questions</h2>
+      <div class="space-y-4">
+        <div class="bg-white rounded-lg p-4">
+          <h3 class="font-semibold text-slate-800 mb-2">1. Can a silica matting agent be added directly to a polyurethane dispersion?</h3>
+          <p class="text-slate-600 text-sm">Often yes, under moderate shear and with temperature kept low. If the PUD is known to be shear- or solvent-sensitive, a safer route is to predisperse the silica in water with wetting agent and defoamer and then add that slurry to the PUD under gentle stirring.</p>
+        </div>
+        <div class="bg-white rounded-lg p-4">
+          <h3 class="font-semibold text-slate-800 mb-2">2. Why does my matte PUD coating lose matting efficiency compared with an acrylic?</h3>
+          <p class="text-slate-600 text-sm">PUD films often level very well and can wet and cover silica particles near the surface, and higher-solids PUD formulas shrink less on drying, so fewer particles are pushed up into the surface. A grade with higher matting efficiency, a slightly higher dosage within the 1 to 4 percent range or a lower application solids usually restores the gloss target.</p>
+        </div>
+        <div class="bg-white rounded-lg p-4">
+          <h3 class="font-semibold text-slate-800 mb-2">3. Does silica affect film formation of a PUD coating?</h3>
+          <p class="text-slate-600 text-sm">It can. Porous silica absorbs water and part of the coalescent or co-solvent, which may slightly raise the minimum film-forming temperature of the system. Check film formation and cracking at the lowest drying temperature you expect on the line, and adjust coalescent if needed.</p>
+        </div>
+        <div class="bg-white rounded-lg p-4">
+          <h3 class="font-semibold text-slate-800 mb-2">4. Why does gloss change in a 2K waterborne PU after mixing?</h3>
+          <p class="text-slate-600 text-sm">As the polyisocyanate reacts with water and the polyol, viscosity, film shrinkage and leveling change over the pot life, which shifts how the silica sits at the surface. Measure gloss on panels sprayed at the start, middle and end of the pot life and specify the usable window.</p>
+        </div>
+        <div class="bg-white rounded-lg p-4">
+          <h3 class="font-semibold text-slate-800 mb-2">5. Which Censilcoat grade suits a matte PUD clear coat?</h3>
+          <p class="text-slate-600 text-sm">Censil651, d50 4.9 to 5.2 μm and benchmarked against ED 2, is the lead grade for fine-touch, high-clarity semi-matte and matte PUD clears. Censil660 suits water-white clears on dark wood and Censil1650A suits lower-gloss or tactile finishes. A free 2 kg sample is available.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-10 bg-slate-900 text-white rounded-xl p-6">
+      <h2 class="text-xl font-bold mb-2">Trial a fine-touch grade in your PUD formula</h2>
+      <p class="text-slate-300 text-sm">Tell us your PUD or hybrid binder, crosslinker if any, dry film thickness, current matting grade and dosage, and target gloss at 60° and 85°. We will suggest a grade to run side by side with your current one and send a free 2 kg sample with TDS, SDS and benchmark sheet. <a href="/contact.html" class="underline text-white">Request your free 2 kg sample here</a>.</p>
+    </section>
+  </article>
+
+  <div class="mt-12 text-center">
+    <a class="inline-block bg-sky-600 hover:bg-sky-700 text-white font-semibold px-8 py-3 rounded-lg shadow-md transition" href="/contact.html">
+      Request a Free 2 kg Sample →
+    </a>
+  </div>
+</main>
+
+<footer class="bg-slate-900 text-white py-12 mt-16">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <p class="text-lg font-semibold mb-2">Censil — Factory-Direct Silica Matting Agents</p>
+    <p class="text-slate-400 text-sm mb-4">Matched to commonly used imported grades at 20-30% lower cost</p>
+    <p class="text-slate-500 text-xs">© 2026 Longyan Shenghe Trading Co., Ltd. All rights reserved.</p>
+  </div>
+</footer>
+
+
+</body></html>
